@@ -7,3 +7,4 @@
 - 注册实验室子模块：`examples/quanttide-github-lab` → `quanttide-github-lab`（Apache 2.0）。
 - 注册案例集子模块：`docs/gallery` → `quanttide-gallery-of-github-platform`。
 - 注册报告子模块：`data/report` → `quanttide-report-of-github-platform`。
+- 注册应用子模块：`apps/qtcloud-github` → `qtcloud-github`（Apache-2.0）。
